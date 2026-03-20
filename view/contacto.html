@@ -1,0 +1,93 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alpina - Empresa de Productos Lacteos</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <img src="../img/logo.png" alt="Logo de Alphina" class="logo">
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../view/productos.html">Productos</a></li>
+                <li><a href="../view/nosotros.html">Nosotros</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contáctanos</h1>
+        <div class="contacto-grid">
+ 
+            <div class="contacto-card">
+                <a href="https://wa.me/573103456789?text=Hola%20quiero%20saber%20mas%20informacion%20sobre%20sus%20productos">
+                <img src="../img/whatsapp.png" alt="WhatsApp">
+                </a>
+                <h2>WhatsApp</h2>
+                <p>+57 300 000 0000</p>
+            </div>
+ 
+            <div class="contacto-card">
+                <a href="https://papertoilet.com/">
+                <img src="../img/correo.png" alt="Correo">
+                </a>
+                <h2>Correo</h2>
+                <p>contacto@alpina.com</p>
+            </div>
+ 
+            <div class="contacto-card">
+                <a href="https://www.google.com/maps/place/La+Caba%C3%B1a+Alpina/@4.9106429,-73.9434541,16z/data=!4m6!3m5!1s0x8e4076849d5f25b7:0xb2011f994788f1b7!8m2!3d4.9113538!4d-73.9422847!16s%2Fg%2F1td01jqp?entry=ttu&g_ep=EgoyMDI2MDMxNy4wIKXMDSoASAFQAw%3D%3D">
+                <img src="../img/ubicacion.png" alt="Ubicación">
+                </a>
+                <h2>Ubicación</h2>
+                <p>Bogotá, Colombia</p>
+            </div>
+ 
+        </div>
+ 
+
+        <div class="mapa-contenedor">
+            <h2>¿Dónde estamos?</h2>
+            <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7950.346685596722!2d-73.94345414749553!3d4.91064294669081!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4076849d5f25b7%3A0xb2011f994788f1b7!2sLa%20Caba%C3%B1a%20Alpina!5e0!3m2!1ses-419!2sus!4v1774038643556!5m2!1ses-419!2sus" 
+            width="600"
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+ 
+        <!-- Formulario -->
+        <div class="formulario-contenedor">
+            <h2>Envíanos un mensaje</h2>
+            <form>
+                <div class="campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Tu nombre">
+                </div>
+ 
+                <div class="campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" placeholder="tucorreo@email.com">
+                </div>
+ 
+                <div class="campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+ 
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </div>
+ 
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Alphina. Todos los derechos reservados.</p>
+    </footer>
+</html>
